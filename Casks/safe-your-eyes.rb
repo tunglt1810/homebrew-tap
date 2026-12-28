@@ -1,9 +1,9 @@
 cask "safe-your-eyes" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.9.0"
-  sha256 arm:   "e8bdf76352924756ca6e7290983cd4802509b525e005e224c931c082959cea37",
-         intel: "88e38e430c846a2a256e8406331d026ea1722217595f812cae76f905cc5cc9d8"
+  version "0.9.1"
+  sha256 arm:   "cf7ea9b8cf531a0ea4cbdc904b181e715e45ff6613a292f50167647127beadd2",
+         intel: "7865d7f5729733160cd96138bb6d927e2a754c1a28e3aab8097663e708e602c8"
 
   url "https://github.com/tunglt1810/safe-your-eyes/releases/download/v#{version}/safe-your-eyes-macos-#{arch}.zip"
   name "Safe Your Eyes"
